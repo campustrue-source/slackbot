@@ -1,0 +1,16 @@
+{
+  "name": "slack-bot-alice",
+  "version": "1.0.0",
+  "description": "Slack에서 Claude AI로 답변하는 봇",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0",
+    "@slack/bolt": "^3.21.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
